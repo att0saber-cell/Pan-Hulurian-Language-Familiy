@@ -1,11 +1,11 @@
 # Population of Srokeskia
-I start of with a population number of 778,640. This is the current number I have for the population, but I will soon recalculate this by estimating a population of each major settlement and each rural region and adding those up. I will do that in Google sheets, and then add what I get here.
+I start off with a population number of 778,640 which I have created. This is the current number I have for the population, but I will soon recalculate this by creating a population of each major settlement and each rural region and adding those up. I will do that in Google sheets, and then add what I get here.
 
 Upon creating and adding together the populations of all major population centers, we have a figure of 628,686, which nearly reaches the initial estimate. We now have to add up rural populations.
 
 The full population is 1,204,767.
 
-# Population Breakdown by Region
+# Population Breakdown by Region and Urbanization
 
 This data splits the country into two subsets, rural regions and urban centers. First provided is the data for urban centers
 
@@ -44,7 +44,7 @@ This data splits the country into two subsets, rural regions and urban centers. 
 | Ferrest	|	18,238 |
 | Birra	|	4,677 |
 | Majst Galen	|	7,238 |
-| Total Urban Pop	|	628686 |
+| Total Urban Pop	|	628,686 |
 
 | Rural Regions	|	Population |
 |---|---|	
@@ -87,7 +87,9 @@ This data splits the country into two subsets, rural regions and urban centers. 
 |Dzemalia	|	14,679 |
 |Total Rural Population | 576,081 |
 
+This means that the population of Srokeskia is 52% Urban and 48% Rural. This gives Srokeskia an urbanization rate of 52%.
 
+# Population Broken Down by Ethnicity
 
 
 

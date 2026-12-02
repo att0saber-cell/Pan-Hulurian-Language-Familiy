@@ -202,7 +202,7 @@ Imperitive formed with prefix `ts-`, along with the suffixes `-we` or `-eu` on t
 
  ## 4.1 Conjugation of To Be
 
-The verb to be is one of the few irregular verbs in Lanôsoje. It is conjugated for gender (animate, inanimate), tense (past present, future), and has five paradigms (Simple/Qualitative, Continuous, Imperitave, Uncertain, Existential). The animate infiniive form is `kti` and the inanimate infinitive form is `usu`.
+The verb to be is one of the few irregular verbs in Lanôstoje. It is conjugated for gender (animate, inanimate), tense (past present, future), and has five paradigms (Simple/Qualitative, Continuous, Imperitave, Uncertain, Existential). The animate infiniive form is `kti` and the inanimate infinitive form is `usu`.
 
 *Simple/Qualitative*
 | | inanimate | animate |

@@ -1,5 +1,4 @@
 ## Shelter
-
  -Can be made in various ways - given the steep mountains
    -Valleys
     - less secure, more likely to flood

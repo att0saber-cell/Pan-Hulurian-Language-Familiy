@@ -19,7 +19,7 @@
  - Hopes often stifled, hold little power
 
 ## Lenoshten Advocates
- - Plead the cause of the Indigenous people's of the island
+ - Plead the cause of the Indigenous peoples of the island
  - Seek to protect old ways of life and old lands
  - Seen as standing in the way of the good of everyone else
 
@@ -27,6 +27,7 @@
  - See the division in the country as weakness
  - View the country as needing to be powerful in order to survive in a dog eat dog world
  - Want to improve the country without dissent, building arms and infrastructure and crushing weak elements
+ - Permeate the countries officer corps and industrial leaders and administrators, and the military in general
 
 ## Rural Right
  - View issues as a result of departing from country's values

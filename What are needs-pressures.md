@@ -1,13 +1,13 @@
 ## Shelter
 
--Can be made in various ways - given the steep mountains
-  -Valleys
+ -Can be made in various ways - given the steep mountains
+   -Valleys
     - less secure, more likely to flood
     - Pit houses, longhouses, log cabins, stone houses, blockhouses
     - These would especially be along major rivers
     - Easier to farm --- > More affluent, large clans living in the valleys due to needing to be able to defend the prime turf
     - Valley clans likely to be more dependent on agrigulture
-  -Artificial ledges
+   -Artificial ledges
     -Will require retaining walls, probably of stone --- > Masonry
     -Where can they live before retaining walls are made? 
        - temporary dwellings, tents, pit dwellings
